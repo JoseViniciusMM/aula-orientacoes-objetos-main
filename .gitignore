@@ -1,0 +1,36 @@
+# ── Gradle ──────────────────────────────────────
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ── IntelliJ IDEA / Android Studio ──────────────
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ── VS Code ──────────────────────────────────────
+.vscode/
+
+# ── macOS ────────────────────────────────────────
+.DS_Store
+*.DS_Store
+
+# ── Variáveis de ambiente ────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ─────────────────────────────────────────
+*.log
+logs/
+
+# ── Arquivos de upload / storage local ───────────
+uploads/
+avatars/
+
+# ── Fat JAR gerado ───────────────────────────────
+*.jar
